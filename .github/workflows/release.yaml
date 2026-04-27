@@ -13,7 +13,7 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
       packages: write
     steps:
       - name: Checkout
@@ -24,19 +24,5 @@ jobs:
         with:
           publish-features: "true"
           base-path-to-features: "./src"
-          generate-docs: "true"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Open PR for generated documentation
-        uses: peter-evans/create-pull-request@v6
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          title: "docs: update generated feature READMEs"
-          commit-message: "docs: update generated feature READMEs"
-          branch: automated-feature-docs
-          delete-branch: true
-          body: |
-            Automated update of generated feature documentation.
-
-            Triggered by ${{ github.sha }} on ${{ github.ref }}.

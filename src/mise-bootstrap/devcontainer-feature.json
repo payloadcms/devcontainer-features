@@ -1,0 +1,14 @@
+{
+  "id": "mise-bootstrap",
+  "version": "1.0.0",
+  "name": "mise project bootstrap",
+  "description": "On container create, runs `mise trust` + `mise install` in the workspace and then runs the appropriate JS package manager (pnpm / yarn / npm / bun) based on the project's lockfile.",
+  "documentationURL": "https://github.com/payloadcms/devcontainer-features/tree/main/src/mise-bootstrap",
+  "postCreateCommand": "/usr/local/share/mise-bootstrap/postCreate.sh",
+  "dependsOn": {
+    "ghcr.io/devcontainers-extra/features/mise:1": {}
+  },
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ]
+}

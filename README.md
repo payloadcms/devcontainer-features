@@ -6,7 +6,7 @@ A collection of [devcontainer features](https://containers.dev/implementors/feat
 
 | Feature | Reference |
 | --- | --- |
-| [mise-node](src/mise-node) | `ghcr.io/payloadcms/devcontainer-features/mise-node:1` |
+| [mise-bootstrap](src/mise-bootstrap) | `ghcr.io/payloadcms/devcontainer-features/mise-bootstrap:1` |
 
 ## Usage
 
@@ -16,7 +16,7 @@ Reference a feature in your `.devcontainer/devcontainer.json`:
 {
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
-    "ghcr.io/payloadcms/devcontainer-features/mise-node:1": {}
+    "ghcr.io/payloadcms/devcontainer-features/mise-bootstrap:1": {}
   }
 }
 ```

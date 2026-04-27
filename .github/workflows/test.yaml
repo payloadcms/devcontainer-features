@@ -21,7 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         feature:
-          - mise-node
+          - mise-bootstrap
         baseImage:
           - mcr.microsoft.com/devcontainers/base:ubuntu
           - mcr.microsoft.com/devcontainers/base:debian
